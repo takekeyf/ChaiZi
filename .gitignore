@@ -1,0 +1,31 @@
+# Local settings and build outputs
+/build/
+.gradle/
+.idea/
+local.properties
+*.apk
+*.apks
+*.aab
+*.idsig
+# Credentials and user data
+*.jks
+*.p12
+*.pfx
+*.keystore
+*.pem
+*.key
+.pass
+.env
+.env.*
+keystore.properties
+signing.properties
+*.db
+*.sqlite*
+/*.json
+/backups/
+# Test output
+/*.png
+*.log
+__pycache__/
+*.py[cod]
+.DS_Store
